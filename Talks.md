@@ -2,7 +2,12 @@
 
 ## Shortlisted talk selections
 
+* Lightning: Open Source Licenses - Tai
+* (Kubernetes tool - info tba) - Andreas
+
 ## Suggested topics
+
+* Open Source Licenses Deep Dive
 
 # Submit/request a talk
 
